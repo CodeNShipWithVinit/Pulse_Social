@@ -1,0 +1,94 @@
+.cat-sidebar { display: flex; flex-direction: column; gap: 6px; }
+
+.cat-sidebar__heading {
+  font-family: var(--font-display);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  color: var(--text-3);
+  text-transform: uppercase;
+  margin-bottom: 6px;
+}
+
+.cat-sidebar__list { display: flex; flex-direction: column; gap: 3px; }
+
+.cat-sidebar__row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background: none;
+  border: 1px solid transparent;
+  border-radius: var(--radius-sm);
+  cursor: pointer;
+  padding: 8px 10px;
+  width: 100%;
+  transition: all var(--transition);
+  text-align: left;
+}
+.cat-sidebar__row:hover {
+  background: color-mix(in srgb, var(--cat-color) 8%, transparent);
+  border-color: color-mix(in srgb, var(--cat-color) 20%, transparent);
+}
+.cat-sidebar__row--active {
+  background: color-mix(in srgb, var(--cat-color) 14%, transparent);
+  border-color: color-mix(in srgb, var(--cat-color) 35%, transparent);
+}
+
+.cat-sidebar__icon { font-size: 18px; flex-shrink: 0; }
+
+.cat-sidebar__info { flex: 1; min-width: 0; }
+
+.cat-sidebar__label {
+  display: block;
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--text);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.cat-sidebar__row--active .cat-sidebar__label { color: var(--cat-color); }
+
+.cat-sidebar__desc {
+  display: block;
+  font-size: 11px;
+  color: var(--text-3);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.cat-sidebar__count {
+  font-family: var(--font-display);
+  font-size: 11px;
+  font-weight: 700;
+  color: var(--text-3);
+  background: var(--bg-3);
+  padding: 2px 6px;
+  border-radius: 6px;
+  flex-shrink: 0;
+}
+
+.cat-sidebar__stats {
+  margin-top: 16px;
+  background: var(--bg-3);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  padding: 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.cat-sidebar__stat {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 12px;
+  color: var(--text-2);
+}
+.cat-sidebar__stat strong {
+  font-family: var(--font-display);
+  font-size: 14px;
+  color: var(--text);
+}

@@ -1,0 +1,17 @@
+.landing-page { min-height: 100vh; }
+
+.landing-page__layout {
+  max-width: 1240px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1fr 280px;
+  gap: 32px;
+  padding: 32px 24px 64px;
+}
+
+.landing-page__feed { min-width: 0; }
+
+@media (max-width: 960px) {
+  .landing-page__layout { grid-template-columns: 1fr; }
+  .landing-page__sidebar { display: none; }
+}
